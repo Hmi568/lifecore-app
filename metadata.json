@@ -1,0 +1,6 @@
+{
+  "name": "Global Dashboard",
+  "description": "A private personal life management dashboard for tracking finance, habits, tasks, debts, and goals with AI-powered insights.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["Firebase", "AI Insights", "Finance Tracking", "Habit Tracking"]
+}
